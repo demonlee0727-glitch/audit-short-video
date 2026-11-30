@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short Video Script and Caption Audit"
+  short_description: "Compare final scripts, recorded speech, and timed captions"
+  default_prompt: "Use $audit-short-video to compare my approved script, final cut, and subtitles and give me a timecoded fix list."
